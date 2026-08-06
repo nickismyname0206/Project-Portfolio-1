@@ -30,11 +30,6 @@ During airport arrival operations at Kualanamu International Airport (KNO), a cr
 
 ---
 
-## 📂 File Directory
-*   `Nik_Zaleha_Project_Portfolio_No1.pdf` - Full professional visual slide presentation generated via Gamma AI.
-
----
-
 ## 💼 Contact & Professional Connect
 *   **Name:** Nik Zaleha Nik Hassan
 *   **Role:** Travel & Logistics Coordinator / MICE Management Professional
